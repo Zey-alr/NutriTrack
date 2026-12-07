@@ -1,6 +1,6 @@
 # NutriTrack — Nutrition and Weekly Weight Tracker
 
-Full-stack React + Vite / Node.js + Express / SQLite application based on the supplied light-blue-and-white PowerPoint prototype.
+Full-stack React + Vite / Node.js + Express / SQLite application.
 
 ## Features
 - Account registration and login (bcrypt password hashing, JWT authentication)
@@ -43,7 +43,6 @@ NODE_ENV=production JWT_SECRET='your-strong-random-secret' USDA_API_KEY='your-ke
 
 The Express server serves the built frontend from `client/dist` on `PORT` (default 4000). Use a Node-compatible host with **persistent disk storage** for `server/data/nutritrack.db` or set `DATABASE_PATH` to a persistent volume path. Ephemeral hosting storage will lose user data on redeploy. Configure HTTPS in production, restrict `CLIENT_ORIGIN` if frontend and backend are deployed separately, and never commit `.env`.
 
-**Deployment status:** Source is prepared for deployment; no live URL is included. You must deploy it to your own hosting account.
 
 ## API routes
 
@@ -65,32 +64,7 @@ The Express server serves the built frontend from `client/dist` on `PORT` (defau
 
 All endpoints except register/login/health require `Authorization: Bearer <token>`.
 
-## Prototype mapping
-- Prototype login → Auth page
-- Prototype dashboard → Dashboard with macro progress bars
-- Prototype search + serving selection → Add Food page
-- Prototype goal editing → Goals page
-- Prototype history → History page + date-filtered dashboard
-- New feature → Weight Progress page with weekly check-ins and chart
 
-## Heuristic evaluation (required for class)
-
-The team must actually run an evaluation with another group and document findings. Suggested evaluator tasks:
-1. Register and log in.
-2. Search for chicken breast, set 100 g, and add it to Lunch; verify the dashboard updates.
-3. Change protein goal from 160 g to 180 g; verify the new goal on the dashboard.
-4. View an earlier date's food log.
-5. Add weight check-ins for two different weeks and inspect the trend chart.
-
-Evaluate navigation clarity, visibility of system status, consistency, error prevention, labels, mobile layout, and feedback after saving. **Record actual problems found, severity, fixes, and before/after screenshots**. Do not claim an evaluation or revision happened unless it actually did.
-
-## Team role suggestion (assign real members)
-- UX/UI lead: design system, responsiveness, heuristic evaluation and revision
-- Frontend lead: React screens, state management, accessibility
-- Backend/database lead: Express API, SQLite schema, auth
-- Integration/testing/deployment lead: USDA integration, testing, deployment, video
-
-A 3-person team can combine the last role with another.
 
 ## Important limitations
 - USDA data types vary: nutrient data is normalized from reported values; for branded foods, check label serving units. The UI treats displayed nutrition as per 100 g estimates; some USDA branded records may instead use different reported bases.
