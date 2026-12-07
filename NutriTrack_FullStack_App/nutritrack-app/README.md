@@ -1,4 +1,4 @@
-# NutriTrack — Nutrition and Weekly Weight Tracker
+# NutriTrack - Nutrition and Weekly Weight Tracker
 
 Full-stack React + Vite / Node.js + Express / SQLite application.
 
