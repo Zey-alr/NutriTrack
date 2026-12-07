@@ -2,6 +2,9 @@
 
 Full-stack React + Vite / Node.js + Express / SQLite application.
 
+## The nutritrack website
+https://nutritrack-wqht.onrender.com/
+
 ## Features
 - Account registration and login (bcrypt password hashing, JWT authentication)
 - USDA FoodData Central food search (server-side API proxy)
