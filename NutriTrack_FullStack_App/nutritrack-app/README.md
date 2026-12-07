@@ -13,10 +13,6 @@ Full-stack React + Vite / Node.js + Express / SQLite application.
 - Weekly weight check-ins with an interactive trend chart and history
 - Mobile-responsive design
 
-## Requirements
-- Node.js 22+ (recommended)
-- Free USDA FoodData Central API key: https://fdc.nal.usda.gov/api-key-signup/
-
 ## Local setup
 
 ```bash
